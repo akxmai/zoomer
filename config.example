@@ -1,0 +1,11 @@
+# Minimum zoom scale
+min_scale = 0.01
+
+# Zoom acceleration per wheel step
+scroll_speed = 1.5
+
+# Pan inertia damping
+drag_friction = 6.0
+
+# Zoom inertia damping
+scale_friction = 4.0

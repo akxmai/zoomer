@@ -1,0 +1,4 @@
+module CWlrScreencopy [system] {
+    header "wlr-screencopy.h"
+    export *
+}

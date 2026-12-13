@@ -1,0 +1,5 @@
+module CXDG [system] {
+    header "xdg.h"
+    link "wayland-client"
+    export *
+}

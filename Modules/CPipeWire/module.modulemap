@@ -1,0 +1,5 @@
+module CPipeWire [system] {
+    header "pipewire.h"
+    link "pipewire-0.3"
+    export *
+}

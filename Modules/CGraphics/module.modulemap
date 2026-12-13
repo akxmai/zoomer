@@ -1,0 +1,6 @@
+module CGraphics [system] {
+    header "graphics.h"
+    link "EGL"
+    link "GL"
+    export *
+}

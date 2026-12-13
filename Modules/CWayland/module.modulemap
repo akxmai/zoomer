@@ -1,0 +1,6 @@
+module CWayland [system] {
+    header "wayland.h"
+    link "wayland-client"
+    link "wayland-egl"
+    export *
+}

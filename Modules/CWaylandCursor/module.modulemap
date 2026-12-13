@@ -1,0 +1,5 @@
+module CWaylandCursor [system] {
+    header "cursor.h"
+    link "wayland-cursor"
+    export *
+}

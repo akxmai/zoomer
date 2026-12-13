@@ -1,0 +1,4 @@
+module CWlrLayerShell [system] {
+    header "wlr-layer-shell.h"
+    export *
+}
